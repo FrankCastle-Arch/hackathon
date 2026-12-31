@@ -53,7 +53,9 @@ function GameBoard() {
       position = (position + 1) % tiles.length
       setSelected(position)
       steps += 1
-      if (steps < roll) {
+      const roll = randomNumber(1, 6)
+      setLastRoll(roll)
+      if (steps < 6) {
         setTimeout(hop, 250)
       } else {
         setRolling(false)
